@@ -13,7 +13,6 @@ class CsvReadError(RevenueProcessingError):
 class DatabaseError(RevenueProcessingError):
     """Database operation failure."""
 
-
 class CsvWriteError(RevenueProcessingError):
     """CSV write failure."""
 
